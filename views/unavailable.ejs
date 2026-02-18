@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Working Hours App</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">WorkingHours</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/services">Our Services</a></li>
+                <li><a href="/contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="unavailable-container">
+            <div class="unavailable-icon">⏰</div>
+            <h1>Service Unavailable</h1>
+            <p><%= message %></p>
+            
+            <div class="working-hours">
+                <h3>Our Working Hours:</h3>
+                <ul>
+                    <li>Monday: 9 AM - 5 PM</li>
+                    <li>Tuesday: 9 AM - 5 PM</li>
+                    <li>Wednesday: 9 AM - 5 PM</li>
+                    <li>Thursday: 9 AM - 5 PM</li>
+                    <li>Friday: 9 AM - 5 PM</li>
+                    <li>Saturday: Closed</li>
+                    <li>Sunday: Closed</li>
+                </ul>
+            </div>
+            
+            <p style="margin-top: 2rem;">Please visit us during our working hours. Thank you for your understanding!</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Working Hours App. Available Monday-Friday, 9 AM - 5 PM.</p>
+    </footer>
+</body>
+</html>

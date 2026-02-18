@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %> - Working Hours App</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">WorkingHours</a>
+            <ul class="nav-links">
+                <li><a href="/" class="<%= currentPage === 'home' ? 'active' : '' %>">Home</a></li>
+                <li><a href="/services" class="<%= currentPage === 'services' ? 'active' : '' %>">Our Services</a></li>
+                <li><a href="/contact" class="<%= currentPage === 'contact' ? 'active' : '' %>">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="welcome-section">
+            <h1>Welcome to Our Company</h1>
+            <h2>Your Success is Our Priority</h2>
+            <p>We are a dynamic team of professionals dedicated to providing exceptional services to our clients. With years of experience and a passion for innovation, we help businesses thrive in the digital age.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Innovation</h3>
+                    <p>Cutting-edge solutions tailored to your needs</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3>Expertise</h3>
+                    <p>Professional team with years of experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Support</h3>
+                    <p>24/7 customer support for your peace of mind</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Working Hours App. Available Monday-Friday, 9 AM - 5 PM.</p>
+    </footer>
+</body>
+</html>
